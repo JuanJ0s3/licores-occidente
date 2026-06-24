@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+    <nav class='navbar'>
+        <h2>Licores Occidente</h2>
+    </nav>
+    <section class="section">
+        <h2 class="section-title">Finalizar Compra</h2>
+        <form id="checkoutForm">
+            <input id="nombre" placeholder="Nombre" required>
+            <input id="apellido" placeholder="Apellido" required>
+            <input id="telefono" placeholder="Teléfono" required>
+            <input id="correo" type="email" placeholder="Correo" required>
+            <input id="direccion" placeholder="Dirección" required>
+            <input id="ciudad" placeholder="Ciudad" required>
+            <select id="metodo">
+                <option>Transferencia</option>
+                <option>Contra entrega</option>
+                <option>Pago en línea (Próximamente)</option>
+            </select>
+            <button class="btn" type="button" onclick="finalizarCompra()">Confirmar Pedido</button>
+        </form>
+    </section>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <nav class='navbar'>
+        <div class='logo-brand'><img src='img/logoLicOccidente.png' alt='Logo'><span>Licores Occidente</span></div>
+        <div class='menu'><a href='index.html'>Inicio</a><a href='productos.html'>Productos</a><a
+                href='nosotros.html'>Nosotros</a><a href='contacto.html'>Contacto</a>
+        </div>
+        <a href='carrito.html'>
+            <div>🛒<span id='cont'>0</span></div>
+        </a>
+
+    </nav>
+    <section class="section">
+        <h2 class="section-title">Contáctanos</h2>
+        <div class="contact-layout">
+            <div class="contact-info">
+
+                <h3>Información de Contacto</h3>
+
+                <p>
+                    <i class="fas fa-map-marker-alt"></i>
+                    Santa Fe de Antioquia, Colombia
+                </p>
+
+                <p>
+                    <i class="fas fa-phone"></i>
+                    +57 300 123 4567
+                </p>
+
+                <p>
+                    <i class="fas fa-envelope"></i>
+                    contacto@licoresoccidente.com
+                </p>
+
+                <div class="social-section">
+
+                    <h3>Síguenos</h3>
+
+                    <div class="social-links">
+
+                        <a href="https://facebook.com" target="_blank" class="social-card facebook">
+
+                                <i class="fab fa-facebook-f"></i>
+                                <strong>Facebook</strong>
+                          
+                        </a>
+
+                        <br>
+
+                        <a href="https://instagram.com" target="_blank" class="social-card instagram">
+
+                            <i class="fab fa-instagram"></i>
+                            <strong>Instagram</strong>
+
+                        </a>
+
+                        <br>
+
+                        <a href="https://wa.me/573001234567" target="_blank" class="social-card whatsapp-card">
+
+                            <i class="fab fa-whatsapp"></i>
+                            <strong>WhatsApp</strong>
+                            <!-- <small>Atención inmediata</small> -->
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="map-container">
+
+                    <iframe
+                        src="https://maps.google.com/maps?q=Santa%20Fe%20de%20Antioquia&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                        loading="lazy">
+                    </iframe>
+
+                </div>
+
+            </div>
+            <div class="contact-form"><input id="nombre" placeholder="Nombre"><input id="correo"
+                    placeholder="Correo"><textarea id="mensaje" placeholder="Mensaje"></textarea><button class="btn"
+                    onclick="enviarMensaje()">Enviar mensaje</button>
+                <div id="estado"></div>
+            </div>
+        </div>
+    </section>
+    <footer>
+
+        <h3>Licores Occidente</h3>
+
+        <p>
+            Tu distribuidor de confianza en Santa Fe de Antioquia.
+        </p>
+
+        <br>
+
+        <p>
+            © 2026 Todos los derechos reservados.
+        </p>
+
+    </footer>
+
+    <!-- WHATSAPP -->
+
+    <a href="https://wa.me/573001234567" target="_blank" class="whatsapp">
+
+        <i class="fab fa-whatsapp"></i>
+
+    </a>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos</title>
+    <link rel='stylesheet' href='css/estilos.css'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <nav class='navbar'>
+        <div class='logo-brand'><img src='img/logoLicOccidente.png' alt='Logo'><span>Licores Occidente</span></div>
+        <div class='menu'><a href='index.html'>Inicio</a><a href='productos.html'>Productos</a><a
+                href='nosotros.html'>Nosotros</a><a href='contacto.html'>Contacto</a>
+        </div>
+        <a href='carrito.html'><div>🛒<span id='cont'>0</span></div></a>
+        
+    </nav>
+
+
+    <section class='section'>
+        <h2 class='section-title'>Catálogo</h2>
+        <div class='cards'>
+
+
+
+            <div class='card'>
+                <img src='img/wiskiePermiun.jpg'>
+                <h3>Whisky Premium</h3>
+                <p>$120.000</p>
+                <input type='number' id='qty-whisky' min='1' max='20' value='1'><button class='btn' onclick="agregarConCantidad('Whisky Premium',120000,'qty-whisky',20)">Añadir al carrito</button>
+                <button class='btn' onclick="comprarAhora('Whisky Premium',120000)">Comprar ahora</button>
+            </div>
+
+            <div class='card'>
+                <img src='img/ron.jpg'>
+                <h3>Ron Reserva</h3>
+                <p>$85.000</p>
+                <input type='number' id='qty-ron' min='1' max='30' value='1'><button class='btn' onclick="agregarConCantidad('Ron',85000,'qty-ron',30)">Añadir al carrito</button>
+                <button class='btn' onclick="comprarAhora('Ron',85000)">Comprar ahora</button>
+            </div>
+
+            <div class='card'>
+                <img src='img/vodka.jpg'>
+                <h3>Vodka Importado</h3>
+                <p>$95.000</p>
+                <input type='number' id='qty-vodka' min='1' max='25' value='1'><button class='btn' onclick="agregarConCantidad('Vodka',95000,'qty-vodka',25)">Añadir al carrito</button>
+                <button class='btn' onclick="comprarAhora('Vodka',95000)">Comprar ahora</button>
+            </div>
+
+            <div class='card'>
+                <img src='img/tequila.jpg'>
+                <h3>Tequila Gold</h3>
+                <p>$140.000</p>
+                <input type='number' id='qty-tequila' min='1' max='15' value='1'><button class='btn' onclick="agregarConCantidad('Tequila',140000,'qty-tequila',15)">Añadir al carrito</button>
+                <button class='btn' onclick="comprarAhora('Tequila',140000)">Comprar ahora</button>
+            </div>
+
+
+
+
+
+
+        </div>
+        <a class='btn' href='carrito.html'>Ver carrito</a>
+    </section>
+    <script src='js/script.js'></script>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h3>Licores Occidente</h3>
+
+        <p>
+            Tu distribuidor de confianza en Santa Fe de Antioquia.
+        </p>
+
+        <br>
+
+        <p>
+            © 2026 Todos los derechos reservados.
+        </p>
+
+    </footer>
+
+    <!-- WHATSAPP -->
+  
+
+    <a href="https://wa.me/573001234567"
+       target="_blank"
+       class="whatsapp">
+
+        <i class="fab fa-whatsapp"></i>
+
+    </a>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

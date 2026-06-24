@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Carrito | Licores Occidente</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class='navbar'>
+        <div class='logo-brand'><img src='img/logoLicOccidente.png' alt='Logo'><span>Licores Occidente</span></div>
+        <div class='menu'><a href='index.html'>Inicio</a><a href='productos.html'>Productos</a><a
+                href='nosotros.html'>Nosotros</a><a href='contacto.html'>Contacto</a>
+        </div>
+        <a href='carrito.html'>
+            <div>🛒<span id='cont'>0</span></div>
+        </a>
+
+    </nav>
+
+
+
+    <!-- CONTENIDO -->
+
+    <section class="section">
+
+        <h2 class="section-title">
+            Mi Carrito
+        </h2>
+
+        <div class="cart-container">
+
+            <ul id="lista"></ul>
+
+            <div class="cart-summary">
+
+                <p>
+                    Subtotal:
+                    <span id="total">$0</span>
+                </p>
+
+                <p>
+                    Envío:
+                    <span>$10.000</span>
+                </p>
+
+                <hr>
+
+                <h3>
+                    Total estimado:
+                    <span id="totalFinal">$10.000</span>
+                </h3>
+
+            </div>
+
+        </div>
+
+        <div class="cart-actions">
+
+            <a href="productos.html" class="btn">
+
+                Seguir comprando
+
+            </a>
+
+            <button class="btn" onclick="vaciarCarrito()">
+
+                Vaciar carrito
+
+            </button>
+
+            <a href="checkout.html" class="btn">
+
+                Proceder al pago
+
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h3>Licores Occidente</h3>
+
+        <p>
+            Tu distribuidor de confianza
+            en Santa Fe de Antioquia.
+        </p>
+
+        <p>
+            © 2026 Todos los derechos reservados.
+        </p>
+
+    </footer>
+
+    <!-- WHATSAPP -->
+
+    <a href="https://wa.me/573001234567" target="_blank" class="whatsapp">
+
+        <i class="fab fa-whatsapp"></i>
+
+    </a>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
